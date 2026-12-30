@@ -1,4 +1,11 @@
 # HelpDesk Pro
+## 🚀 Live Demo
+
+**Live Website:** https://helpdesk-pro-b1jm.onrender.com
+
+**GitHub Repository:** https://github.com/Jeevasundar-S/HelpDesk-Pro
+
+You can access the deployed HelpDesk Pro application using the live website link above.
 
 Full-stack academic project: Java 21 + Spring Boot 3.5 + Spring Data JPA + MySQL + Bootstrap 5 + JavaScript.
 
