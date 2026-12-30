@@ -1,0 +1,1 @@
+package com.helpdesk.repo;import org.springframework.data.jpa.repository.JpaRepository;import com.helpdesk.entity.TicketHistory;import java.util.*;public interface HistoryRepository extends JpaRepository<TicketHistory,Long>{List<TicketHistory> findByTicketIdOrderByCreatedAtDesc(Long id);}

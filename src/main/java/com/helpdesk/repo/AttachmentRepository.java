@@ -1,0 +1,1 @@
+package com.helpdesk.repo;import org.springframework.data.jpa.repository.JpaRepository;import com.helpdesk.entity.Attachment;import java.util.*;public interface AttachmentRepository extends JpaRepository<Attachment,Long>{List<Attachment> findByTicketId(Long id);}

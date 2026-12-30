@@ -1,0 +1,1 @@
+package com.helpdesk.repo;import org.springframework.data.jpa.repository.JpaRepository;import com.helpdesk.entity.Message;import java.util.*;public interface MessageRepository extends JpaRepository<Message,Long>{List<Message> findByTicketIdOrderByCreatedAtAsc(Long id);}

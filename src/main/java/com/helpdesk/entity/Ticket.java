@@ -1,0 +1,3 @@
+package com.helpdesk.entity;
+import jakarta.persistence.*;import java.time.*;
+@Entity @Table(name="tickets") public class Ticket{@Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id;@Column(unique=true) public String ticketNumber;public String subject;@Column(length=5000) public String description;public String category;public String priority="MEDIUM";public String status="OPEN";@ManyToOne public User requester;@ManyToOne public User assignedTo;public LocalDateTime createdAt=LocalDateTime.now();public LocalDateTime updatedAt=LocalDateTime.now();public LocalDateTime dueAt;public LocalDateTime resolvedAt;}

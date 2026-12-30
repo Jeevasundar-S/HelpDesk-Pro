@@ -1,0 +1,21 @@
+
+# Maven generated files
+target/
+
+# Uploaded attachments
+uploads/
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+
+# Environment and local secrets
+.env
+.env.*
+application-local.properties
+
+# Logs
+*.log
